@@ -5,11 +5,14 @@ build/
 
 # Dependencies
 node_modules/
+.open-next/
+.wrangler/
 
 # Environment files
 .env
 .env.local
 .env.*.local
+.dev.vars
 
 # TypeScript
 *.tsbuildinfo

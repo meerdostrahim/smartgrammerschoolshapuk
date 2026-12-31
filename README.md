@@ -77,6 +77,14 @@ weekly period requirements, grading bands, timetable settings + periods, 36 stud
 admission applications (`SGADM-001…`), fee records, challans (`SGSS-001…`), examination results and a generated
 timetable for every class.
 
+### Cloudflare Workers
+
+The project uses OpenNext to deploy Next.js to Cloudflare Workers. In Cloudflare Workers Builds, set the build
+command to `npm run cf:build` and the deploy command to `npm run cf:deploy`. Set `DATABASE_URL` and any other
+secrets as Worker secrets in Cloudflare; do not commit them in `.dev.vars`.
+
+For local Worker preview, run `npm run cf:preview`.
+
 To re-seed from scratch:
 
 ```bash
